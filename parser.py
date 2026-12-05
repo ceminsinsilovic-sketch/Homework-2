@@ -3,7 +3,7 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 
 URL = "https://books.toscrape.com/"
-RATE = 110  # Условный курс фунта к рублю
+RATE = 110
 TIMEOUT = 10
 
 if RATE <= 0:
